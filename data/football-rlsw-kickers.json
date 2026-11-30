@@ -2273,22 +2273,6 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/198/original_Eintracht_Trier.jpg?1493059530"
     },
     {
-      "id": "football-rlsw-kickers-2426433",
-      "sport": "football",
-      "competition": "Regionalliga Südwest",
-      "gender": "men",
-      "round": "Spieltag 16",
-      "start": "2026-11-25T18:00:00Z",
-      "timeConfirmed": true,
-      "location": "maxworx Sportpark, Dreieich",
-      "homeTeamId": "eintracht-frankfurt-ii",
-      "homeTeamName": "Eintracht Frankfurt II",
-      "homeTeamLogo": "https://assets.dfb.de/uploads/000/018/117/original_Eintracht_Frankfurt.jpg?1493059503",
-      "awayTeamId": "1-fsv-mainz-05-ii",
-      "awayTeamName": "1. FSV Mainz 05 II",
-      "awayTeamLogo": "https://assets.dfb.de/uploads/000/200/976/original_FSV_Mainz_05_500x500.jpg?1560342690"
-    },
-    {
       "id": "football-rlsw-kickers-2426441",
       "sport": "football",
       "competition": "Regionalliga Südwest",
@@ -2481,22 +2465,6 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/202/original_Kickers_Offenbach.jpg?1493059533"
     },
     {
-      "id": "football-rlsw-kickers-2426455",
-      "sport": "football",
-      "competition": "Regionalliga Südwest",
-      "gender": "men",
-      "round": "Spieltag 18",
-      "start": "2026-11-28T13:00:00Z",
-      "timeConfirmed": true,
-      "location": "SIBRE-Sportzentrum Haarwasen, Haiger",
-      "homeTeamId": "tsv-steinbach-haiger",
-      "homeTeamName": "TSV Steinbach Haiger",
-      "homeTeamLogo": "https://assets.dfb.de/uploads/000/067/325/original_TSV_Steinbach.jpg?1493097180",
-      "awayTeamId": "sv-sandhausen",
-      "awayTeamName": "SV Sandhausen",
-      "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/152/original_SV_Sandhausen.jpg?1493059515"
-    },
-    {
       "id": "football-rlsw-kickers-2426456",
       "sport": "football",
       "competition": "Regionalliga Südwest",
@@ -2543,22 +2511,6 @@
       "awayTeamId": "stuttgarter-kickers",
       "awayTeamName": "Stuttgarter Kickers",
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/169/original_Stuttgarter_Kickers.jpg?1493059520"
-    },
-    {
-      "id": "football-rlsw-kickers-2426454",
-      "sport": "football",
-      "competition": "Regionalliga Südwest",
-      "gender": "men",
-      "round": "Spieltag 18",
-      "start": "2026-11-29T13:00:00Z",
-      "timeConfirmed": true,
-      "location": "Stadion der Stadt Fulda (Sportpark Johannisau), Fulda",
-      "homeTeamId": "sg-barockstadt-fulda-lehnerz",
-      "homeTeamName": "SG Barockstadt Fulda-Lehnerz",
-      "homeTeamLogo": "https://assets.dfb.de/uploads/000/263/745/original_SG_Barockstadt_Fulda-Lehnerz.jpg?1656428341",
-      "awayTeamId": "sv-eintracht-trier-05",
-      "awayTeamName": "Eintracht Trier",
-      "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/198/original_Eintracht_Trier.jpg?1493059530"
     },
     {
       "id": "football-rlsw-kickers-2426457",
@@ -4881,5 +4833,5 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/202/original_Kickers_Offenbach.jpg?1493059533"
     }
   ],
-  "lastChecked": "2026-11-23T17:28:30.740658+00:00"
+  "lastChecked": "2026-11-30T18:27:30.736304+00:00"
 }

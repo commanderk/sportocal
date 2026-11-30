@@ -1441,6 +1441,22 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/191/original_borussia-moenchengladbach.jpg?1493059528"
     },
     {
+      "id": "football-ffb2-2424620",
+      "sport": "football",
+      "competition": "2. Frauen-Bundesliga",
+      "gender": "women",
+      "round": "Spieltag 13",
+      "start": "2026-12-08T14:00:00Z",
+      "timeConfirmed": true,
+      "location": null,
+      "homeTeamId": "1-fc-koeln-ii",
+      "homeTeamName": "1. FC Köln II",
+      "homeTeamLogo": "https://assets.dfb.de/uploads/000/018/194/original_fc-koeln.jpg?1493059529",
+      "awayTeamId": "sgs-essen",
+      "awayTeamName": "SGS Essen",
+      "awayTeamLogo": "https://assets.dfb.de/uploads/000/300/939/original_SGS_Essen_500x500_2024.jpg?1712667234"
+    },
+    {
       "id": "football-ffb2-2424608",
       "sport": "football",
       "competition": "2. Frauen-Bundesliga",
@@ -2897,5 +2913,5 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/194/original_fc-koeln.jpg?1493059529"
     }
   ],
-  "lastChecked": "2026-11-23T17:28:30.740658+00:00"
+  "lastChecked": "2026-11-30T18:27:30.736304+00:00"
 }
