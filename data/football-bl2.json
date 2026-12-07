@@ -1912,7 +1912,7 @@
       "round": "Spieltag 14",
       "start": "2026-12-05T12:00:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Fritz-Walter-Stadion, Kaiserslautern",
       "homeTeamId": "1-fc-kaiserslautern",
       "homeTeamName": "1. FC Kaiserslautern",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_1_FC_Kaiserslautern.svg",
@@ -1928,7 +1928,7 @@
       "round": "Spieltag 14",
       "start": "2026-12-05T12:00:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Max-Morlock-Stadion, Nürnberg",
       "homeTeamId": "1-fc-nuernberg",
       "homeTeamName": "1. FC Nürnberg",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/1._FC_Nürnberg_logo.svg",
@@ -1944,7 +1944,7 @@
       "round": "Spieltag 14",
       "start": "2026-12-05T12:00:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Wildparkstadion, Karlsruhe",
       "homeTeamId": "karlsruher-sc",
       "homeTeamName": "Karlsruher SC",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Karlsruher_SC_Logo_2.svg",
@@ -4897,5 +4897,5 @@
       "awayTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_1_FC_Kaiserslautern.svg"
     }
   ],
-  "lastChecked": "2026-11-30T18:27:30.736304+00:00"
+  "lastChecked": "2026-12-07T18:32:59.592961+00:00"
 }

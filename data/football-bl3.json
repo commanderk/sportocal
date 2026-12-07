@@ -2504,7 +2504,7 @@
       "round": "Spieltag 16",
       "start": "2026-12-05T15:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Merkur Spielarena, Düsseldorf",
       "homeTeamId": "fortuna-duesseldorf",
       "homeTeamName": "Fortuna Düsseldorf",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Fortuna_D%C3%BCsseldorf.svg/960px-Fortuna_D%C3%BCsseldorf.svg.png",
@@ -6081,5 +6081,5 @@
       "awayTeamLogo": "https://upload.wikimedia.org/wikipedia/de/7/7e/SC_Preussen_Muenster_Logo_2018.svg"
     }
   ],
-  "lastChecked": "2026-11-30T18:27:30.736304+00:00"
+  "lastChecked": "2026-12-07T18:32:59.592961+00:00"
 }
