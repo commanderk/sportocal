@@ -2632,7 +2632,7 @@
       "round": "Spieltag 17",
       "start": "2026-12-12T13:00:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Ludwigsparkstadion, Saarbrücken",
       "homeTeamId": "1-fc-saarbruecken",
       "homeTeamName": "1. FC Saarbrücken",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/de/thumb/f/ff/1._FC_Saarbr%C3%BCcken.svg/960px-1._FC_Saarbr%C3%BCcken.svg.png",
@@ -6081,5 +6081,5 @@
       "awayTeamLogo": "https://upload.wikimedia.org/wikipedia/de/7/7e/SC_Preussen_Muenster_Logo_2018.svg"
     }
   ],
-  "lastChecked": "2026-12-07T18:32:59.592961+00:00"
+  "lastChecked": "2026-12-15T00:39:18.560843+00:00"
 }

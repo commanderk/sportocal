@@ -2024,7 +2024,7 @@
       "round": "Spieltag 15",
       "start": "2026-12-11T17:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "SchücoArena, Bielefeld",
       "homeTeamId": "dsc-arminia-bielefeld",
       "homeTeamName": "DSC Arminia Bielefeld",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Arminia_Bielefeld_Logo_2021%E2%80%93.svg",
@@ -2104,7 +2104,7 @@
       "round": "Spieltag 15",
       "start": "2026-12-12T19:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Rudolf-Harbig-Stadion, Dresden",
       "homeTeamId": "dynamo-dresden",
       "homeTeamName": "Dynamo Dresden",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Logo_SG_Dynamo_Dresden_neu.svg/960px-Logo_SG_Dynamo_Dresden_neu.svg.png",
@@ -4897,5 +4897,5 @@
       "awayTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_1_FC_Kaiserslautern.svg"
     }
   ],
-  "lastChecked": "2026-12-07T18:32:59.592961+00:00"
+  "lastChecked": "2026-12-15T00:39:18.560843+00:00"
 }

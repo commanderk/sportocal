@@ -1457,22 +1457,6 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/300/939/original_SGS_Essen_500x500_2024.jpg?1712667234"
     },
     {
-      "id": "football-ffb2-2424608",
-      "sport": "football",
-      "competition": "2. Frauen-Bundesliga",
-      "gender": "women",
-      "round": "Spieltag 14",
-      "start": "2026-12-13T13:00:00Z",
-      "timeConfirmed": true,
-      "location": "Stadion Lichterfelde, Berlin",
-      "homeTeamId": "fc-viktoria-1889-berlin",
-      "homeTeamName": "FC Viktoria Berlin",
-      "homeTeamLogo": "https://assets.dfb.de/uploads/000/323/307/original_FC_Viktoria_Berlin_Frauen_500x500.jpg?1756372318",
-      "awayTeamId": "tsg-1899-hoffenheim-ii",
-      "awayTeamName": "TSG Hoffenheim II",
-      "awayTeamLogo": "https://assets.dfb.de/uploads/000/113/632/original_1899_hoffenheim.jpg?1493132487"
-    },
-    {
       "id": "football-ffb2-2424609",
       "sport": "football",
       "competition": "2. Frauen-Bundesliga",
@@ -1521,22 +1505,6 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/191/original_borussia-moenchengladbach.jpg?1493059528"
     },
     {
-      "id": "football-ffb2-2424612",
-      "sport": "football",
-      "competition": "2. Frauen-Bundesliga",
-      "gender": "women",
-      "round": "Spieltag 14",
-      "start": "2026-12-13T13:00:00Z",
-      "timeConfirmed": true,
-      "location": "Karl-Liebknecht-Stadion, Potsdam",
-      "homeTeamId": "1-ffc-turbine-potsdam",
-      "homeTeamName": "Turbine Potsdam",
-      "homeTeamLogo": "https://assets.dfb.de/uploads/000/201/602/original_Turbine_Potsdam_Logo_2019_(500).jpg?1561040702",
-      "awayTeamId": "fc-ingolstadt-04",
-      "awayTeamName": "FC Ingolstadt",
-      "awayTeamLogo": "https://assets.dfb.de/uploads/000/200/946/original_FC_Ingolstadt_Logo.jpg?1560333603"
-    },
-    {
       "id": "football-ffb2-2424613",
       "sport": "football",
       "competition": "2. Frauen-Bundesliga",
@@ -1553,20 +1521,20 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/194/original_fc-koeln.jpg?1493059529"
     },
     {
-      "id": "football-ffb2-2424614",
+      "id": "football-ffb2-2424608",
       "sport": "football",
       "competition": "2. Frauen-Bundesliga",
       "gender": "women",
       "round": "Spieltag 14",
-      "start": "2026-12-13T13:00:00Z",
+      "start": "2026-12-13T17:00:00Z",
       "timeConfirmed": true,
-      "location": "Stadion auf dem Wurfplatz, Berlin",
-      "homeTeamId": "hertha-bsc",
-      "homeTeamName": "Hertha BSC",
-      "homeTeamLogo": "https://assets.dfb.de/uploads/000/018/129/original_Hertha_BSC.jpg?1493059507",
-      "awayTeamId": "vfl-bochum",
-      "awayTeamName": "VfL Bochum",
-      "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/234/original_vfl-bochum.jpg?1493059542"
+      "location": "Stadion Lichterfelde, Berlin",
+      "homeTeamId": "fc-viktoria-1889-berlin",
+      "homeTeamName": "FC Viktoria Berlin",
+      "homeTeamLogo": "https://assets.dfb.de/uploads/000/323/307/original_FC_Viktoria_Berlin_Frauen_500x500.jpg?1756372318",
+      "awayTeamId": "tsg-1899-hoffenheim-ii",
+      "awayTeamName": "TSG Hoffenheim II",
+      "awayTeamLogo": "https://assets.dfb.de/uploads/000/113/632/original_1899_hoffenheim.jpg?1493132487"
     },
     {
       "id": "football-ffb2-2424606",
@@ -2913,5 +2881,5 @@
       "awayTeamLogo": "https://assets.dfb.de/uploads/000/018/194/original_fc-koeln.jpg?1493059529"
     }
   ],
-  "lastChecked": "2026-12-07T18:32:59.592961+00:00"
+  "lastChecked": "2026-12-15T00:39:18.560843+00:00"
 }
