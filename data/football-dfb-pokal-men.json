@@ -897,12 +897,28 @@
       "awayTeamLogo": "https://i.imgur.com/sdE62e2.png"
     },
     {
+      "id": "football-dfb-pokal-men-89503",
+      "sport": "football",
+      "competition": "DFB-Pokal",
+      "gender": "men",
+      "round": "Viertelfinale",
+      "start": "2027-02-02T19:45:00Z",
+      "timeConfirmed": true,
+      "location": null,
+      "homeTeamId": "eintracht-frankfurt",
+      "homeTeamName": "Eintracht Frankfurt",
+      "homeTeamLogo": "https://i.imgur.com/X8NFkOb.png",
+      "awayTeamId": "sc-freiburg",
+      "awayTeamName": "SC Freiburg",
+      "awayTeamLogo": "https://i.imgur.com/r3mvi0h.png"
+    },
+    {
       "id": "football-dfb-pokal-men-89500",
       "sport": "football",
       "competition": "DFB-Pokal",
       "gender": "men",
       "round": "Viertelfinale",
-      "start": "2027-02-02T14:30:00Z",
+      "start": "2027-02-03T19:45:00Z",
       "timeConfirmed": true,
       "location": null,
       "homeTeamId": "fc-augsburg",
@@ -913,28 +929,12 @@
       "awayTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg"
     },
     {
-      "id": "football-dfb-pokal-men-89501",
-      "sport": "football",
-      "competition": "DFB-Pokal",
-      "gender": "men",
-      "round": "Viertelfinale",
-      "start": "2027-02-02T14:30:00Z",
-      "timeConfirmed": true,
-      "location": null,
-      "homeTeamId": "sv-darmstadt-98",
-      "homeTeamName": "SV Darmstadt 98",
-      "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
-      "awayTeamId": "rb-leipzig",
-      "awayTeamName": "RB Leipzig",
-      "awayTeamLogo": "https://i.imgur.com/Rpwsjz1.png"
-    },
-    {
       "id": "football-dfb-pokal-men-89502",
       "sport": "football",
       "competition": "DFB-Pokal",
       "gender": "men",
       "round": "Viertelfinale",
-      "start": "2027-02-02T14:30:00Z",
+      "start": "2027-02-09T19:45:00Z",
       "timeConfirmed": true,
       "location": null,
       "homeTeamId": "holstein-kiel",
@@ -945,21 +945,21 @@
       "awayTeamLogo": "https://i.imgur.com/v0tkpNx.png"
     },
     {
-      "id": "football-dfb-pokal-men-89503",
+      "id": "football-dfb-pokal-men-89501",
       "sport": "football",
       "competition": "DFB-Pokal",
       "gender": "men",
       "round": "Viertelfinale",
-      "start": "2027-02-02T14:30:00Z",
+      "start": "2027-02-10T19:45:00Z",
       "timeConfirmed": true,
       "location": null,
-      "homeTeamId": "eintracht-frankfurt",
-      "homeTeamName": "Eintracht Frankfurt",
-      "homeTeamLogo": "https://i.imgur.com/X8NFkOb.png",
-      "awayTeamId": "sc-freiburg",
-      "awayTeamName": "SC Freiburg",
-      "awayTeamLogo": "https://i.imgur.com/r3mvi0h.png"
+      "homeTeamId": "sv-darmstadt-98",
+      "homeTeamName": "SV Darmstadt 98",
+      "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
+      "awayTeamId": "rb-leipzig",
+      "awayTeamName": "RB Leipzig",
+      "awayTeamLogo": "https://i.imgur.com/Rpwsjz1.png"
     }
   ],
-  "lastChecked": "2026-12-15T00:39:18.560843+00:00"
+  "lastChecked": "2026-12-21T14:20:27.210626+00:00"
 }
