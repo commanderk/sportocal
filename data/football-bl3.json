@@ -2840,7 +2840,7 @@
       "round": "Spieltag 18",
       "start": "2026-12-20T12:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "WIRmachenDRUCK Arena, Aspach-Großaspach",
       "homeTeamId": "vfb-stuttgart-ii",
       "homeTeamName": "VfB Stuttgart II",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/VfB_Stuttgart_1893_Logo.svg/960px-VfB_Stuttgart_1893_Logo.svg.png",
@@ -2856,7 +2856,7 @@
       "round": "Spieltag 18",
       "start": "2026-12-20T15:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Sportclub Arena, Verl",
       "homeTeamId": "sc-verl",
       "homeTeamName": "SC Verl",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/SC_Verl_Logo.svg/960px-SC_Verl_Logo.svg.png",
@@ -2872,7 +2872,7 @@
       "round": "Spieltag 18",
       "start": "2026-12-20T18:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Merkur Spielarena, Düsseldorf",
       "homeTeamId": "fortuna-duesseldorf",
       "homeTeamName": "Fortuna Düsseldorf",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Fortuna_D%C3%BCsseldorf.svg/960px-Fortuna_D%C3%BCsseldorf.svg.png",
@@ -6081,5 +6081,5 @@
       "awayTeamLogo": "https://upload.wikimedia.org/wikipedia/de/7/7e/SC_Preussen_Muenster_Logo_2018.svg"
     }
   ],
-  "lastChecked": "2026-12-21T14:20:27.210626+00:00"
+  "lastChecked": "2026-12-28T15:40:01.087540+00:00"
 }

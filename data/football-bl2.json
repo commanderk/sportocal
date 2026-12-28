@@ -2264,7 +2264,7 @@
       "round": "Spieltag 16",
       "start": "2026-12-20T12:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Voith-Arena, Heidenheim",
       "homeTeamId": "1-fc-heidenheim-1846",
       "homeTeamName": "1. FC Heidenheim 1846",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/1._FC_Heidenheim_1846.svg",
@@ -2280,7 +2280,7 @@
       "round": "Spieltag 16",
       "start": "2026-12-20T12:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Heinz-von-Heiden-Arena, Hannover",
       "homeTeamId": "hannover-96",
       "homeTeamName": "Hannover 96",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hannover_96_Logo.svg",
@@ -2296,7 +2296,7 @@
       "round": "Spieltag 16",
       "start": "2026-12-20T12:30:00Z",
       "timeConfirmed": true,
-      "location": null,
+      "location": "Merck-Stadion am Böllenfalltor, Darmstadt",
       "homeTeamId": "sv-darmstadt-98",
       "homeTeamName": "SV Darmstadt 98",
       "homeTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg",
@@ -4897,5 +4897,5 @@
       "awayTeamLogo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_1_FC_Kaiserslautern.svg"
     }
   ],
-  "lastChecked": "2026-12-21T14:20:27.210626+00:00"
+  "lastChecked": "2026-12-28T15:40:01.087540+00:00"
 }
